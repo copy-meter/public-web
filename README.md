@@ -1,7 +1,7 @@
-# Copy Meter Public Website
+# Sitio web público de Copy Meter
 
-This repository contains only the generated static website published from the private copy-meter/web source repository.
+Este repositorio contiene únicamente el sitio web estático generado desde el repositorio privado `copy-meter/web`.
 
-Do not add application source code here. A successful publish from the private website repository replaces the generated files in this repository. GitHub Pages deploys the committed static output using the workflow in .github/workflows/pages.yml.
+No añadas aquí código fuente de la aplicación. Cada publicación correcta desde el repositorio privado reemplaza los archivos generados de este repositorio. GitHub Pages despliega los archivos estáticos confirmados mediante el flujo de trabajo de `.github/workflows/pages.yml`.
 
-The site is built with the /public-web/ base path for GitHub Pages project hosting.
+El sitio se compila con la ruta base `/public-web/` para alojarlo como proyecto de GitHub Pages.
