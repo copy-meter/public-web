@@ -33,6 +33,9 @@ jobs:
           mkdir -p _site
           cp index.html favicon.png _site/
           cp -a assets _site/assets
+          if [ -d screenshots ]; then
+            cp -a screenshots _site/screenshots
+          fi
           touch _site/.nojekyll
 
       - name: Upload Pages artifact
